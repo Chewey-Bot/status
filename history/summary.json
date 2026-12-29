@@ -65,22 +65,23 @@
     "url": "https://api.chewey-bot.top/analytics/getlatest/220625669032247296",
     "icon": "https://icons.duckduckgo.com/ip3/api.chewey-bot.top.ico",
     "slug": "analytics",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.53%",
+    "uptimeMonth": "97.52%",
     "uptimeYear": "99.75%",
     "time": 248,
-    "timeDay": 191,
-    "timeWeek": 213,
-    "timeMonth": 1161,
-    "timeYear": 286,
+    "timeDay": 154,
+    "timeWeek": 201,
+    "timeMonth": 1129,
+    "timeYear": 285,
     "dailyMinutesDown": {
       "2026-01-17": 85,
       "2026-02-09": 134,
       "2026-12-15": 940,
-      "2026-12-14": 145
+      "2026-12-14": 145,
+      "2026-12-29": 0
     }
   },
   {
